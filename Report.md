@@ -171,9 +171,9 @@
 <br>
 Демонстрация пользовательского интерфейса представлена ниже. 
 <br>
-![fac](https://github.com/VasilyShaytan/DistributedComputingSoftware/raw/master/img/gui1.png)<br>
+![fac1](https://github.com/VasilyShaytan/DistributedComputingSoftware/raw/master/img/gui1.png)<br>
 <br>
-![fac](https://github.com/VasilyShaytan/DistributedComputingSoftware/raw/master/img/gui2.png)<br>
+![fac2](https://github.com/VasilyShaytan/DistributedComputingSoftware/raw/master/img/gui2.png)<br>
 
 ## Пункт №8. Проектирование и реализация сервисного слоя
 Реализация сервисного слоя находится в пакете service. Фасад — это простой интерфейс работы со сложной подсистемой, содержащей множество классов. Фасад может иметь урезанный интерфейс, не имеющий 100% функциональности, которую можно достичь, используя сложную подсистему напрямую. Но он предоставляет именно те функции, которые нужны клиенту, и скрывает все остальное. Схема паттерна представлена ниже:<br>
