@@ -151,7 +151,6 @@
 * Хорошо подходит под паттерн "Модель предметной области"
 
 Далее для классов бизнес-логики были написаны свои преобразователи. 
-![preob](https://github.com/VasilyShaytan/SoftwareArchDesign/raw/master/diagrams/mapper.png)<br/>
 <br>
 ![bd2](https://github.com/VasilyShaytan/DistributedComputingSoftware/raw/master/img/db0.png)
 <br/>
